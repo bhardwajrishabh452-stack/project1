@@ -1,0 +1,34 @@
+div{
+    float: left;
+}
+.logo{
+    background-color: blue;
+    width: 20%;
+    height: 100px;
+}
+.mobile{
+    background-color: rgb(33, 33, 97);
+    width: 80%;
+    height: 100px;
+}
+.slider{
+    background-color: rgb(255, 0, 149);
+    width: 100%;
+    height: 300px;
+}
+.product1{
+    background-color: rgb(0, 255, 98);
+    width: 25%;
+    height: 400px;
+}
+.product2{
+    background-color: blanchedalmond;
+}
+.product3{
+    background-color: rgb(177, 113, 18);
+}
+.footer{
+     background-color: rgb(41, 108, 166);
+    width: 100%;
+    height: 100px;
+}

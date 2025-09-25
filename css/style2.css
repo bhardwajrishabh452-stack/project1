@@ -1,0 +1,39 @@
+div{
+    float: left;
+}
+.product1{
+    background-color: red;
+    height: 400px;
+    width: 22%;
+    margin-top: 20px;
+    margin-left: 25px;
+    border: 2px solid black;
+    border-radius: 10px;
+}
+.product2 {
+    background-color: blue;
+    height: 400px;
+    width: 22%;
+    margin-top: 20px;
+    margin-left: 25px;
+    border: 2px solid black;
+    border-radius: 10px;
+}
+.product3 {
+background-color: aqua;
+height: 400px;
+width: 22%;
+margin-top: 20px;
+margin-left: 25px;
+border: 2px solid black;
+border-radius: 10px;
+}
+.product4{
+    background-color: blueviolet;
+    height: 400px;
+    width: 22%;
+    margin-top: 20px;
+    margin-left: 25px;
+    border: 2px solid black;
+    border-radius: 10px ;
+}

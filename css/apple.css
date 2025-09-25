@@ -1,0 +1,94 @@
+
+div{
+    float: left;
+}
+.product1{
+    background-color:white;
+    height: 100px;
+    width: 100%;
+    border: 2px solid gray;
+    ul{
+        list-style-type: none;
+        overflow: hidden;
+        margin: -86px;
+        margin-left: 129px;
+        
+    }
+    li{
+        float:left;
+        margin: 44px;
+        margin-top: -62px;
+        margin-left: 140px;
+
+        
+    }
+    li a{
+        text-decoration: none;
+        display: block;
+    }
+    li:hover{
+        background-color: rgb(247, 239, 239);
+        border: 2px solid rgb(18, 4, 4);
+
+    }
+    ul{
+        list-style-type: none;
+        overflow: hidden;
+        
+        
+    }
+    li{
+        float:right;
+        margin: 57px;
+        margin-top: -61px;
+        margin-left: -5px;
+        
+        
+    }
+    li a{
+        text-decoration: none;
+        display: block;
+    }
+    li:hover{
+        background-color: rgb(245, 237, 237);
+        border: 2px solid rgb(11, 2, 2);
+
+    }
+ }
+ .product2{
+    background-color: white;
+    height: 1000px;
+    width: 60%;
+ }
+ .product3{
+    background-color: white;
+    height: 800px;
+    width: 40%;
+.rishabh{
+    background-color: bisque;
+    height: 350px;
+    width: 90%;
+    margin-left: 22px;
+    margin-top: 30px;
+    border-radius: 5px;
+}
+.rishabh2{
+    background-color: white;
+    height: 82px;
+    width: 77%;
+    border: 2px solid black;
+    border-radius: 10px;
+    margin-left: 34px;
+    margin-top: -13px;
+
+}
+.rishabh3{
+    background-color: white;
+    height: 82px;
+    width: 77%;
+    border: 2px dotted black;
+    border-radius: 10px;
+    margin-left: 34px;
+    margin-top: 18px;
+}
+ }

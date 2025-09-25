@@ -1,0 +1,166 @@
+
+div{
+    float: left;
+}
+.product1{
+    background-color: aliceblue;
+    height: 40px;
+    width: 100%;
+    border: 2px solid white;
+}
+.product2{
+    background-color:oldlace;
+    height: 60px;
+    width: 100%;
+    border:2px solid white ;
+
+    ul{
+        list-style-type: none;
+        overflow: hidden;
+        margin: -49px;
+        margin-right: 173px;
+    }
+    li{
+        float: right;
+        padding-right:20px;
+    }
+    li a{
+        text-decoration: none;
+        display: block;
+    }
+    li:hover{
+        background-color: black;
+        border: 2px solid white;
+
+    }
+}
+.product3{
+    background-color: white;
+    height:500px ;
+    width: 50%;
+    border: 2px solid white ;
+}
+.product4{
+    background-color: white;
+    height: 398px;
+    width: 45%;
+    border: 2px solid white;
+    border-radius: 5px;   
+}
+.product5{
+    background-color: white ;
+    height: 402px;
+    width:4%;
+    margin-left: -5px;
+    
+}
+.product6{
+     background-color: white ;
+     height: 102px;
+     width: 49%;
+     margin-left: -2px;
+     margin-bottom: -1px;
+}
+.product7{
+    background-color:oldlace;
+    height: 50px;
+    width: 100%;
+    border: 2px solid white;
+}
+.product8{
+    background-color:white;
+    height: 184px;
+    width: 100%;
+}
+.product9{
+    background-color: azure;
+    height: 500px;
+    width: 20%;
+    border: 2px solid white;
+    border-radius: 18px;
+    margin-left: 80px;
+    margin-top: 20px;
+}
+.product10{
+    background-color: azure;
+    height: 500px;
+    width: 20%;
+    border: 2px solid white;
+    border-radius: 18px;
+    margin-left: 40px;
+    margin-top: 20px;
+}
+.product11{
+    background-color: azure;
+    height: 500px;
+    width: 20%;
+    border: 2px solid white;
+    border-radius: 18px;
+    margin-left: 40px;
+    margin-top: 20px;
+}
+.product12{
+    background-color: azure;
+    height: 500px;
+    width: 20%;
+    border: 2px solid white;
+    border-radius: 18px;
+    margin-left: 40px;
+    margin-top: 20px;
+}
+.product13{
+    background-color: oldlace;
+    height: 50px;
+    width: 100%;
+    border: 2px solid white;
+    margin-top: 43px;
+}
+.product14{
+    background-color: white;
+    height: 400px;
+    width: 50%;
+    margin-top: 20px;
+
+}
+.product15{
+background-color:white;
+height: 400px;
+width:40%;
+margin-top: 60px;
+margin-left: 80px;
+
+}
+.product16{
+    background-color: white;
+    height: 125px;
+    width: 100%;
+    margin-top: 100px;
+}
+.product17{
+    background-color:azure;
+    height: 300px;
+    width: 21%;
+    margin: 20px;
+    margin-left: 30px;
+    
+}
+.product18{
+    background-color: azure;
+    height: 300px;
+    width: 21%;
+    margin: 20px;
+}
+.product19{
+    background-color: azure;
+    height: 300px;
+    width: 21%;
+    margin: 20px;
+    
+}
+.product20{
+    background-color: azure;
+    height: 300px;
+    width: 21%;
+    margin: 20px;
+    
+}
